@@ -1,0 +1,23 @@
+#include <stdio.h>
+
+int main()
+{
+    int total, year, month, day;
+
+   printf("Enter total days: ");
+    scanf("%d", &total);
+
+  year = total / 365;
+   month = (total % 365) / 30;
+  day = (total % 365) % 30;
+
+   printf("Years = %d\n", year);
+  printf("Months = %d\n", month);
+  printf("Days = %d", day);
+
+   return 0;
+}
+Enter total days: 400
+Years = 1
+Months = 1
+Days = 5
