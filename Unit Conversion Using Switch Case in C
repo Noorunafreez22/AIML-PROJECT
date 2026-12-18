@@ -1,0 +1,50 @@
+#include <stdio.h>
+
+int main()
+{
+    int choice;
+    float n;
+
+   printf("1. Kilometer to meter\n");
+   printf("2. Meter to centimeter\n");
+    printf("3. Kilogram to gram\n");
+    printf("4. Rupees to paise\n");
+
+   printf("Enter your choice: ");
+    scanf("%d", &choice);
+
+   printf("Enter the value: ");
+    scanf("%f", &n);
+
+  switch (choice)
+    {
+        case 1:
+            printf("Meter = %.2f", n * 1000);
+            break;
+
+  case 2:
+            printf("Centimeter = %.2f", n * 100);
+            break;
+
+  case 3:
+            printf("Gram = %.2f", n * 1000);
+            break;
+
+   case 4:
+            printf("Paise = %.2f", n * 100);
+            break;
+
+   default:
+            printf("Invalid");
+    }
+
+   return 0;
+}
+1. Kilometer to meter
+2. Meter to centimeter
+3. Kilogram to gram
+4. Rupees to paise
+
+Enter your choice: 1
+Enter the value: 5
+Meter = 5000.00
