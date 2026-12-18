@@ -1,0 +1,44 @@
+#include <stdio.h>
+
+int main()
+{
+    int sec, hours, minutes, seconds;
+
+   printf("Enter seconds: ");
+    scanf("%d", &sec);
+
+  hours = sec / 3600;
+    minutes = (sec % 3600) / 60;
+    seconds = sec % 60;
+
+  printf("Hours = %d\n", hours);
+   printf("Minutes = %d\n", minutes);
+    #include <stdio.h>
+
+int main()
+{
+    int n, first, last;
+
+  printf("Enter a number: ");
+  scanf("%d", &n);
+
+   last = n % 10;
+  first = n;
+
+  while (first >= 10)
+  {
+      first = first / 10;
+   }
+
+  printf("First digit = %d\n", first);
+  printf("Last digit = %d", last);
+
+   return 0;
+}printf("Seconds = %d", seconds);
+
+   return 0;
+}
+Enter seconds: 3675
+Hours = 1
+Minutes = 1
+Seconds = 15
