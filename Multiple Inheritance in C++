@@ -1,0 +1,60 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+class Coding
+{
+public:
+    string lang;
+    int skill;
+};
+
+class Communication
+{
+public:
+    string voc;
+    bool gestures;
+    void display()
+    {
+        cout << "Good communication needs more than vocabulary"
+             << endl;
+    }
+};
+
+class Placement : public Coding, public Communication
+{
+public:
+    int rank;
+
+    void fin()
+    {
+        cout << "Placement" << endl;
+    }
+};
+
+int main()
+{
+    Placement p;
+
+  p.lang = "C++";
+    p.skill = 90;
+    p.voc = "English";
+    p.gestures = true;
+    p.rank = 1;
+
+   cout << "Language: " << p.lang << endl;
+    cout << "Coding Skill: " << p.skill << endl;
+    cout << "Vocabulary: " << p.voc << endl;
+    cout << "Rank: " << p.rank << endl;
+
+   p.display();
+    p.fin();
+
+  return 0;
+}
+Language: C++
+Coding Skill: 90
+Vocabulary: English
+Rank: 1
+Good communication needs more than vocabulary
+Placement
