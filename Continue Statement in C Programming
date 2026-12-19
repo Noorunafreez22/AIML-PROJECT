@@ -1,0 +1,25 @@
+#include <stdio.h>
+
+int main()
+{
+    for (int i = 1; i <= 10; i++)
+    {
+        if (i == 2)
+        {
+            continue;
+        }
+
+        printf("Hi\n");
+    }
+
+    return 0;
+}
+Hi
+Hi
+Hi
+Hi
+Hi
+Hi
+Hi
+Hi
+Hi
