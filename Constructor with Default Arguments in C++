@@ -1,0 +1,27 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+class Computer
+{
+public:
+    string model;
+    int myyear;
+
+   Computer(string m = "DELL", int y = 2010)
+    {
+        model = m;
+        myyear = y;
+        cout << model << " " << myyear << endl;
+    }
+};
+
+int main()
+{
+    Computer c;
+    Computer c1("Apple", 2000);
+
+  return 0;
+}
+DELL 2010
+Apple 2000
