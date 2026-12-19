@@ -1,0 +1,67 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+class Table
+{
+public:
+    string color;
+    int l, b;
+
+   // Default constructor
+    Table()
+    {
+        cout << "Default Constructor Created" << endl;
+        l = 0;
+        b = 0;
+        color = "";
+    }
+
+  // Constructor with string
+    Table(string c)
+    {
+        l = 0;
+        b = 0;
+        color = c;
+    }
+
+  // Constructor with two integers
+    Table(int len, int br)
+    {
+        l = len;
+        b = br;
+        color = "Nil";
+    }
+
+   void display()
+    {
+        cout << "Length = " << l << endl;
+        cout << "Breadth = " << b << endl;
+        cout << "Color = " << color << endl;
+    }
+};
+
+int main()
+{
+    Table t1;
+    Table t2("Red");
+    Table t3(10, 20);
+
+   t1.display();
+   t2.display();
+    t3.display();
+
+   return 0;
+}
+Default Constructor Created
+Length = 0
+Breadth = 0
+Color =
+
+Length = 0
+Breadth = 0
+Color = Red
+
+Length = 10
+Breadth = 20
+Color = Nil
